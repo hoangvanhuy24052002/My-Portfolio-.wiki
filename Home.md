@@ -39,8 +39,8 @@ my-portfolio/
 ### Installation Steps
 1. Clone the repository
    ```bash
-   git clone https://github.com/yourusername/my-portfolio.git
-   cd my-portfolio
+   git clone https://github.com/yourusername/my-portfolio-.git
+   cd my-portfolio-
    ```
 
 2. Install dependencies
